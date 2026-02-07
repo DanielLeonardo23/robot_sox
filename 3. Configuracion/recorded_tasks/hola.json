@@ -1,0 +1,21 @@
+{
+  "task_name": "hola",
+  "recorded_at": "2026-01-11T17:18:06.187728",
+  "total_actions": 1,
+  "actions": [
+    {
+      "attributes": {
+        "class": "Q6yead QJZfhe H-qa-H-d-c-qd"
+      },
+      "selector": {
+        "type": "xpath",
+        "value": "//*[@id=\"drive-main-page\"]/DIV[1]/DIV[5]/DIV[1]/DIV[1]/DIV[1]/DIV[1]/DIV[2]/DIV[1]/DIV[1]/DIV[1]/DIV[1]/DIV[1]/DIV[1]/DIV[3]/DIV[1]/DIV[1]/svg[1]"
+      },
+      "tag": "svg",
+      "text": "",
+      "timestamp": 1768169866377,
+      "type": "click",
+      "url": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "checklist_ipe_ird": {
+    "hola": {
+      "recipient": "brithany.ramirez@bbva.com",
+      "cc": ""
+    }
+  },
+  "checklist_ipe_pac": {
+    "Ubicacion Archivo": {
+      "recipient": "",
+      "cc": ""
+    },
+    "Ubicacion archivo 2": {
+      "recipient": "",
+      "cc": ""
+    },
+    "Ubicacion archivo 3": {
+      "recipient": "",
+      "cc": ""
+    },
+    "Ubicacion archivo 4": {
+      "recipient": "",
+      "cc": ""
+    },
+    "Conciliacion CTA 69 SALDIAMN": {
+      "recipient": "",
+      "cc": ""
+    },
+    "Conciliacion Ingresos SALDIAMN": {
+      "recipient": "",
+      "cc": ""
+    }
+  }
+}

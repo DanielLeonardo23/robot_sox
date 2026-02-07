@@ -1,0 +1,6 @@
+{
+  "default": {
+    "subject": "Recordatorio: Subir archivo - {task_name}",
+    "message": "Estimado/a,\n\nPor favor, suba el siguiente archivo a Google Drive:\n\nArchivo/Carpeta esperado: {file_path}\nTarea: {task_name}\n\nGracias por su colaboración.\n\nSaludos,\nSistema de Automatización Checklist IPE"
+  }
+}

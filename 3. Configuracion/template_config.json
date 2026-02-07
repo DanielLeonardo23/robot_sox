@@ -1,0 +1,590 @@
+{
+  "templates": {
+    "checklist_ipe_ird": {
+      "base_template_name": "Plantilla - Checklist IPE - IRD",
+      "description": "Plantilla para Checklist de IPE IRD mensual",
+      "parent_folder_name": "2. Checklist de IPE",
+      "parent_folder_id": "1V1PA-rM6oVDRFsr7lUe135v_BjkasITw",
+      "repository_folder_name": "Repositorio",
+      "copy_name_format": "Checklist IPE - IRD (MM.YYYY)",
+      "sheets": {
+        "1.1": {
+          "description": "Hoja para almacenar capturas de pantalla",
+          "image_positions": {
+            "hola": {
+              "cell": "A1",
+              "functionality_type": "focus",
+              "filename": "nueva_tarea_2.png",
+              "focus_target": "PQ_NOGRAVADOS102025",
+              "description": "Nueva tarea de captura",
+              "url": "https://drive.google.com/drive/folders/1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "HOLA",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{MMMM}{YYYY}"
+                },
+                {
+                  "type": "file",
+                  "mode": "dynamic",
+                  "text": "PQ_NOGRAVADOS",
+                  "text_position": "prefix",
+                  "use_separator": false,
+                  "format": "{MM}{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "General",
+              "target_sheet_name": ""
+            },
+            "hola_copia": {
+              "cell": "A1",
+              "functionality_type": "focus",
+              "filename": "nueva_tarea_2.png",
+              "focus_target": "ga",
+              "description": "Nueva tarea de captura",
+              "url": "https://drive.google.com/drive/folders/1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "HOLA",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{MMMM}{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "fixed",
+                  "text": "ga",
+                  "text_position": "prefix",
+                  "use_separator": false,
+                  "format": "{MM}{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "General",
+              "target_sheet_name": ""
+            }
+          }
+        }
+      }
+    },
+    "checklist_ipe_irc": {
+      "base_template_name": "Plantilla - Checklist IPE - IRC",
+      "description": "Plantilla para Checklist de IPE IRC mensual",
+      "parent_folder_name": "3. Checklist de IPE IRC",
+      "parent_folder_id": "FOLDER_ID_IRC_PLACEHOLDER",
+      "repository_folder_name": "Repositorio",
+      "copy_name_format": "IPE - IRC (MM.YYYY)",
+      "sheets": {
+        "1.1": {
+          "description": "Hoja para almacenar capturas de pantalla",
+          "image_positions": {
+            "FOCUS_ACTIVIDAD": {
+              "cell": "A1",
+              "functionality_type": "focus_activity",
+              "filename": "hola.png",
+              "focus_target": "",
+              "description": "Tarea inicial de carpeta prueba",
+              "url": "https://drive.google.com/drive/folders/1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "value": "HOLA",
+                  "format": "{MM}{YYYY}"
+                },
+                {
+                  "type": "file",
+                  "mode": "dynamic",
+                  "value": "PQ_NOGRAVADOS",
+                  "format": "{MM}{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "prueba",
+              "target_sheet_name": ""
+            }
+          }
+        }
+      }
+    },
+    "checklist_ipe_pac": {
+      "base_template_name": "Plantilla - Checklist IPE - PAC",
+      "description": "Plantilla para Checklist de IPE PAC mensual",
+      "parent_folder_name": "4. Checklist de IPE PAC",
+      "parent_folder_id": "1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i",
+      "repository_folder_name": "Repositorio",
+      "copy_name_format": "Checklist IPE - PAC YYYYMM",
+      "sheets": {
+        "2.1": {
+          "description": "Hoja para almacenar capturas de pantalla",
+          "image_positions": {
+            "Ubicacion Archivo": {
+              "cell": "B5",
+              "functionality_type": "focus",
+              "filename": "Ubicacion del archivo 1.png",
+              "focus_target": "2025_BBVA_Impuestos",
+              "description": "Ubicacion del archivo",
+              "url": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA_Impuestos",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "Pago a Cuenta 2.1",
+              "target_sheet_name": ""
+            },
+            "Ubicacion archivo 2": {
+              "cell": "B15",
+              "functionality_type": "focus",
+              "filename": "Ubicacion Archivo 2.png",
+              "focus_target": "12_2025_BBVA",
+              "description": "Ubicacion del Archivo",
+              "url": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA_Impuestos",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{MM}_{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "Pago a Cuenta 2.1",
+              "target_sheet_name": ""
+            },
+            "Ubicacion archivo 3": {
+              "cell": "B25",
+              "functionality_type": "focus",
+              "filename": "Ubicacion Archivo 3.png",
+              "focus_target": "01_BBVA-IGV-RENTA",
+              "description": "Ubicacion del Archivo",
+              "url": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA_Impuestos",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{MM}_{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "fixed",
+                  "text": "01_BBVA-IGV-RENTA",
+                  "text_position": "none",
+                  "use_separator": true,
+                  "format": "{MM}{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "Pago a Cuenta 2.1",
+              "target_sheet_name": ""
+            },
+            "Ubicacion archivo 4": {
+              "cell": "B35",
+              "functionality_type": "focus",
+              "filename": "Ubicacion Archivo 4.png",
+              "focus_target": "122025 IR Banco",
+              "description": "Ubicacion del Archivo",
+              "url": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA_Impuestos",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{MM}_{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "fixed",
+                  "text": "01_BBVA-IGV-RENTA",
+                  "text_position": "none",
+                  "use_separator": true,
+                  "format": "{MM}{YYYY}"
+                },
+                {
+                  "type": "file",
+                  "mode": "dynamic",
+                  "text": " IR Banco",
+                  "text_position": "suffix",
+                  "use_separator": true,
+                  "format": "{MM}{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "Pago a Cuenta 2.1",
+              "target_sheet_name": ""
+            }
+          }
+        },
+        "2.2": {
+          "description": "Hoja para almacenar capturas de pantalla",
+          "image_positions": {
+            "Conciliacion CTA 69 SALDIAMN": {
+              "cell": "A9",
+              "functionality_type": "focus_photo",
+              "filename": "Conciliacion CTA 69 SALDIAMN.png",
+              "focus_target": "122025 IR Banco",
+              "description": "Conciliacion CTA 69 SALDIAMN",
+              "url": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA_Impuestos",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{MM}_{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "fixed",
+                  "text": "01_BBVA-IGV-RENTA",
+                  "text_position": "none",
+                  "use_separator": true,
+                  "format": "{MM}{YYYY}"
+                },
+                {
+                  "type": "file",
+                  "mode": "dynamic",
+                  "text": " IR Banco",
+                  "text_position": "suffix",
+                  "use_separator": true,
+                  "format": "{MM}{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "Pago a Cuenta 2.2",
+              "target_sheet_name": "SALDIARIO"
+            },
+            "Conciliacion Ingresos SALDIAMN": {
+              "cell": "J9",
+              "functionality_type": "focus_photo",
+              "filename": "Conciliacion Ingresos SALDIAMN.png",
+              "focus_target": "122025 IR Banco",
+              "description": "Conciliacion Ingresos SALDIAMN",
+              "url": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "is_dynamic": true,
+              "dynamic_parent_folder": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+              "dynamic_folder_prefix": "",
+              "dynamic_folder_format": "{MM}{YYYY}",
+              "dynamic_filename_prefix": "",
+              "dynamic_filename_format": "{MM}{YYYY}",
+              "dynamic_path_steps": [
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA_Impuestos",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "dynamic",
+                  "text": "_BBVA",
+                  "text_position": "suffix",
+                  "use_separator": false,
+                  "format": "{MM}_{YYYY}"
+                },
+                {
+                  "type": "folder",
+                  "mode": "fixed",
+                  "text": "01_BBVA-IGV-RENTA",
+                  "text_position": "none",
+                  "use_separator": true,
+                  "format": "{MM}{YYYY}"
+                },
+                {
+                  "type": "file",
+                  "mode": "dynamic",
+                  "text": " IR Banco",
+                  "text_position": "suffix",
+                  "use_separator": true,
+                  "format": "{MM}{YYYY}"
+                }
+              ],
+              "size": {
+                "width": 400,
+                "height": 300
+              },
+              "active": true,
+              "group": "Pago a Cuenta 2.2",
+              "target_sheet_name": "ingresos mensual"
+            }
+          }
+        }
+      }
+    },
+    "checklist_ipe_ciniif23": {
+      "base_template_name": "Plantilla - Checklist IPE - CINIIF23",
+      "description": "Plantilla para Checklist de IPE CINIIF23 mensual",
+      "parent_folder_name": "5. Checklist de IPE CINIIF23",
+      "parent_folder_id": "FOLDER_ID_CINIIF23_PLACEHOLDER",
+      "repository_folder_name": "Repositorio",
+      "copy_name_format": "Checklist IPE - CINIIF23 -YYYYMM",
+      "sheets": {
+        "Capturas": {
+          "description": "Hoja para almacenar capturas de pantalla",
+          "image_positions": {
+            "example1": {
+              "cell": "A1",
+              "description": "Captura de ejemplo 1",
+              "size": {
+                "width": 400,
+                "height": 300
+              }
+            },
+            "example2": {
+              "cell": "A10",
+              "description": "Captura de ejemplo 2",
+              "size": {
+                "width": 400,
+                "height": 300
+              }
+            }
+          }
+        },
+        "Resumen": {
+          "description": "Hoja para resumen de capturas",
+          "data_positions": {
+            "fecha_inicio": "A1",
+            "fecha_fin": "A2",
+            "total_capturas": "A3",
+            "urls_procesadas": "A4"
+          }
+        }
+      }
+    }
+  },
+  "url_mappings": {
+    "https://drive.google.com/drive/folders/1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i": {
+      "template": "checklist_ipe_ird",
+      "sheet": "1.1",
+      "position": "hola_copia",
+      "is_dynamic": true,
+      "dynamic_parent_folder": "https://drive.google.com/drive/folders/1K3FJyObAYVDEkj7yyWjbgK4f36v9a26i",
+      "dynamic_folder_prefix": "",
+      "dynamic_folder_format": "{MM}{YYYY}",
+      "dynamic_filename_prefix": "",
+      "dynamic_filename_format": "{MM}{YYYY}",
+      "dynamic_path_steps": [
+        {
+          "type": "folder",
+          "mode": "dynamic",
+          "text": "HOLA",
+          "text_position": "suffix",
+          "use_separator": false,
+          "format": "{MMMM}{YYYY}"
+        },
+        {
+          "type": "folder",
+          "mode": "fixed",
+          "text": "ga",
+          "text_position": "prefix",
+          "use_separator": false,
+          "format": "{MM}{YYYY}"
+        }
+      ]
+    },
+    "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-": {
+      "template": "checklist_ipe_pac",
+      "sheet": "2.2",
+      "position": "Conciliacion Ingresos SALDIAMN",
+      "is_dynamic": true,
+      "dynamic_parent_folder": "https://drive.google.com/drive/folders/1klgZyMGa9Tmqz9IXCTtUmJTDVdErX8_-",
+      "dynamic_folder_prefix": "",
+      "dynamic_folder_format": "{MM}{YYYY}",
+      "dynamic_filename_prefix": "",
+      "dynamic_filename_format": "{MM}{YYYY}",
+      "dynamic_path_steps": [
+        {
+          "type": "folder",
+          "mode": "dynamic",
+          "text": "_BBVA_Impuestos",
+          "text_position": "suffix",
+          "use_separator": false,
+          "format": "{YYYY}"
+        },
+        {
+          "type": "folder",
+          "mode": "dynamic",
+          "text": "_BBVA",
+          "text_position": "suffix",
+          "use_separator": false,
+          "format": "{MM}_{YYYY}"
+        },
+        {
+          "type": "folder",
+          "mode": "fixed",
+          "text": "01_BBVA-IGV-RENTA",
+          "text_position": "none",
+          "use_separator": true,
+          "format": "{MM}{YYYY}"
+        },
+        {
+          "type": "file",
+          "mode": "dynamic",
+          "text": " IR Banco",
+          "text_position": "suffix",
+          "use_separator": true,
+          "format": "{MM}{YYYY}"
+        }
+      ]
+    }
+  },
+  "apps_script_config": {
+    "web_app_url": "https://script.google.com/a/macros/bbva.com/s/AKfycbxPbBHxZ8Wem7U9Rk5MiYdazV413gUSEgTJ4WXKp83AVzxCYjgTueTjUtVyZELn1lWDQw/exec",
+    "timeout": 120,
+    "retry_attempts": 3
+  },
+  "email_config": {
+    "recipients": [
+      "daniel.escribas@bbva.com",
+      "brithany.ramirez@bbva.com"
+    ],
+    "subject_template": "Confirmación: {template_name} ejecutado - {month_year}",
+    "sender_name": "Sistema de Automatización Checklist IPE"
+  },
+  "chat_webhook_config": {
+    "webhook_url": "https://chat.googleapis.com/v1/spaces/AAQA_oFznUI/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=8CkCyF4BpuZ_petJfvb2dondtPVhiYCoMeRibO7RML0",
+    "enabled": true,
+    "notification_types": {
+      "start_execution": true,
+      "url_processing": true,
+      "success_completion": true,
+      "error_occurred": true,
+      "template_exists": true,
+      "email_sent": true
+    }
+  }
+}
